@@ -5,7 +5,7 @@
   "main": "index.js",
   "scripts": {
     "compile:sass": "node-sass sass/main.scss css/style.css",
-    "start": "live-server"
+    "start": "node init && live-server"
   },
   "author": "parth",
   "license": "ISC",
